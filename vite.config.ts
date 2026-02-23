@@ -1,10 +1,25 @@
 
-  import { defineConfig } from 'vite';
+  import { defineConfig, type Plugin } from 'vite';
   import react from '@vitejs/plugin-react-swc';
   import path from 'path';
 
+  function figmaAssetPlaceholder(): Plugin {
+    const placeholderPath = path.resolve(__dirname, './src/assets/placeholder.svg');
+
+    return {
+      name: 'figma-asset-placeholder',
+      enforce: 'pre',
+      resolveId(source) {
+        if (source.startsWith('figma:asset/')) {
+          return placeholderPath;
+        }
+        return null;
+      },
+    };
+  }
+
   export default defineConfig({
-    plugins: [react()],
+    plugins: [figmaAssetPlaceholder(), react()],
     resolve: {
       extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
       alias: {

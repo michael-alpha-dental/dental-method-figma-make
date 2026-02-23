@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827" />
+      <stop offset="1" stop-color="#0b1220" />
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4af7a" stop-opacity="0.15" />
+      <stop offset="0.5" stop-color="#d4af7a" stop-opacity="0.35" />
+      <stop offset="1" stop-color="#d4af7a" stop-opacity="0.15" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)" />
+  <path d="M-100 720 C 300 520, 600 980, 1000 760 C 1220 640, 1460 660, 1750 520" fill="none" stroke="url(#shine)" stroke-width="18" />
+  <path d="M-120 220 C 260 120, 520 340, 820 240 C 1100 150, 1320 180, 1720 120" fill="none" stroke="url(#shine)" stroke-width="10" opacity="0.75" />
+
+  <rect x="120" y="120" width="1360" height="660" rx="28" fill="none" stroke="#d4af7a" stroke-opacity="0.18" stroke-width="2" />
+
+  <g fill="#e5e7eb" fill-opacity="0.92">
+    <path d="M800 330c-64 0-120 48-120 114 0 58 38 109 92 109h56c54 0 92-51 92-109 0-66-56-114-120-114Zm-26 195c-33 0-56-39-56-81 0-48 37-82 82-82s82 34 82 82c0 42-23 81-56 81h-52Z" />
+    <path d="M738 438c8 0 14-6 14-14v-30c0-8-6-14-14-14s-14 6-14 14v30c0 8 6 14 14 14Z" />
+    <path d="M862 438c8 0 14-6 14-14v-30c0-8-6-14-14-14s-14 6-14 14v30c0 8 6 14 14 14Z" />
+  </g>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" text-anchor="middle">
+    <text x="800" y="635" font-size="34" fill="#f3f4f6" fill-opacity="0.9">Image placeholder</text>
+    <text x="800" y="680" font-size="18" fill="#d4af7a" fill-opacity="0.8">(Figma asset not yet provided)</text>
+  </g>
+</svg>
