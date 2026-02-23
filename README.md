@@ -1,5 +1,5 @@
 
-  # Chris Test Project
+  # Dental Method
 
   This is a code bundle for Chris Test Project. The original project is available at https://www.figma.com/design/0ME4UbcntgRiMTnvA3d8kW/Chris-Test-Project.
 
